@@ -9,12 +9,11 @@
 
 # ROS
 
-* [ROS tutorials](http://wiki.ros.org/ROS/Tutorials)
+* [ROS2 tutorial](https://docs.ros.org/en/humble/Tutorials.html)
 * [ROS community](https://answers.ros.org/)
 * [ROS stackoverflow](https://stackoverflow.com/questions/tagged/ros)
 * Module Reading List
 * [ROS Cheat Sheet](ROScheatsheet_catkin.pdf)
-* [[Typical workflows]]
 
 # Software Engineering & Version Control System (GIT)
 

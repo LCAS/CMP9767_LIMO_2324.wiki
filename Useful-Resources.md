@@ -1,3 +1,12 @@
+# Linux
+ * [The Linux command line for beginners](https://ubuntu.com/tutorials/command-line-for-beginners)
+
+# Python
+
+* [Python Cheat Sheet](https://github.github.com/training-kit/downloads/github-git-cheat-sheet.pdf)
+* [Jupyter Tutorial Notebooks](https://github.com/jradcliffe5/Python-Lectures)
+* [Collection of free Python Courses](https://github.com/EbookFoundation/free-programming-books/blob/master/free-courses-en.md#python)
+
 # ROS
 
 * [ROS tutorials](http://wiki.ros.org/ROS/Tutorials)
@@ -6,12 +15,6 @@
 * Module Reading List
 * [ROS Cheat Sheet](ROScheatsheet_catkin.pdf)
 * [[Typical workflows]]
-
-# Python
-
-* [Python Cheat Sheet](https://github.github.com/training-kit/downloads/github-git-cheat-sheet.pdf)
-* [Jupyter Tutorial Notebooks](https://github.com/jradcliffe5/Python-Lectures)
-* [Collection of free Python Courses](https://github.com/EbookFoundation/free-programming-books/blob/master/free-courses-en.md#python)
 
 # Software Engineering & Version Control System (GIT)
 

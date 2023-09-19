@@ -3,7 +3,7 @@
 
 # Python
 
-* [Python Cheat Sheet](https://github.github.com/training-kit/downloads/github-git-cheat-sheet.pdf)
+* [Python Cheat Sheet](https://github.com/ehmatthes/pcc_2e/blob/master/cheat_sheets/beginners_python_cheat_sheet_pcc.pdf)
 * [Jupyter Tutorial Notebooks](https://github.com/jradcliffe5/Python-Lectures)
 * [Collection of free Python Courses](https://github.com/EbookFoundation/free-programming-books/blob/master/free-courses-en.md#python)
 

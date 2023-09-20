@@ -1,7 +1,7 @@
 # Installation of the Robot Simulator on your own PC.
 If a docker installation does not work for you, you can also install the robot simulation software directly on your Operating System. The following instructions assume that you are running [Ubuntu 22.04.3 LTS](https://releases.ubuntu.com/jammy/) natively on your PC or on a virtual machine (e.g. [VMWare Workstation Player](https://www.vmware.com/uk/products/workstation-player.html)). After the OS installation, please ensure that all software updates are completed before commencing to the second step.
 
-* Get the system ready to install ROS2 packages.
+* Get the system ready to install ROS2 packages and all other dependencies.
 ```
 sudo apt install software-properties-common
 sudo add-apt-repository universe

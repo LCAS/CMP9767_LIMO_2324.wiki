@@ -1,7 +1,7 @@
 # Installation of the Robot Simulator on your own PC.
 If a docker installation does not work for you, you can also install the robot simulation software directly on your Operating System. The following instructions assume that you are running [Ubuntu 22.04.3 LTS](https://releases.ubuntu.com/jammy/) natively on your PC or on a virtual machine (e.g. [VMWare Workstation Player](https://www.vmware.com/uk/products/workstation-player.html)). After the OS installation, please ensure that all software updates are completed before commencing to the second step.
 
-* Get the system ready to install ROS2 packages and all other dependencies.
+ * Get the system ready to install ROS2 packages and all other dependencies.
 ```
 sudo apt install software-properties-common
 sudo add-apt-repository universe
@@ -34,4 +34,22 @@ git clone https://github.com/libuvc/libuvc.git &&\
     cd libuvc &&\ 
     mkdir build && cd build && cmake .. && make -j4 && sudo make install &&\
     sudo ldconfig  && cd ../.. && rm -rf libuvc*
+```
+ * Setup ROS2 environment
+```
+echo "source /opt/ros/humble/setup.bash" >> ~/.bashrc
+echo "export ROS_DOMAIN_ID=0" >> ~/.bashrc
+echo "export ROS_LOCALHOST_ONLY=1" >> ~/.bashrc
+. ~/.bashrc
+```
+
+ * Install robot simulation software
+```
+git clone https://github.com/LCAS/limo_ros2
+./build.sh
+```
+ * run the simulator and check that everything is running as expected
+```
+source install/setup.bash
+ros2 launch limo_gazebosim limo_gazebo_diff.launch.py
 ```

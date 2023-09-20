@@ -10,10 +10,10 @@
 # ROS
 
 * [ROS2 tutorial](https://docs.ros.org/en/humble/Tutorials.html)
-* [ROS community](https://answers.ros.org/)
+* [ROS robotics stackexchange](https://robotics.stackexchange.com/?tags=ros)
 * [ROS stackoverflow](https://stackoverflow.com/questions/tagged/ros)
-* Module Reading List
-* [ROS Cheat Sheet](ROScheatsheet_catkin.pdf)
+* Module Reading List on Blackboard
+* [ROS2 Cheat Sheet](https://www.theconstructsim.com/wp-content/uploads/2021/10/ROS2-Command-Cheat-Sheets-updated.pdf)
 
 # Software Engineering & Version Control System (GIT)
 
@@ -28,5 +28,5 @@
   * [LinkedIn Learning on GIT](https://www.linkedin.com/learning/topics/git)
     * [GIT essentials](https://www.linkedin.com/learning/git-essential-training-the-basics/use-git-version-control-software-to-manage-project-code)
 * Testing
-  * ROSTest: How to write unit tests using [rostest](http://wiki.ros.org/rostest)
+  * [Software Testing in ROS2](https://docs.ros.org/en/humble/Tutorials/Intermediate/Testing/Testing-Main.html)
   * [Jenkins](https://en.wikipedia.org/wiki/Jenkins_(software))

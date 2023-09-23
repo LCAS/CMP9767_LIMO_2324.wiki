@@ -2,10 +2,10 @@ For the LIMO simulator, we are going to use the [ROS2 Humble](https://docs.ros.o
 
 Please ensure that all software updates on your Ubuntu OS are completed before commencing with the rest of the instructions.
 
-# Dockerised installation
+# Dockerised
 This is probably the easiest option since our docker release includes OS, ROS2 and LIMO robot drivers all pre-installed so after initial deployment the simulator can be used straight away. This setup works best on Linux OS (direct deployment of docker on Windows and MacOS not tested thoroughly) but its performance might be far from optimal on slower PCs. The detailed instructions are included [here](https://github.com/LCAS/teaching/wiki/Using-the-Docker-Image) which feature a "plain" CPU image that should run anywhere (also on Windows, Mac etc.). There is also a separate image for hosts with NVidia hardware (requires NVIDIA docker runtime on host) which should use the following _docker-compose_ file instead: [nvidia_develop/kasm-lcas-jammy.docker-compose.yaml](https://raw.githubusercontent.com/LCAS/kasm-workspaces-core-images/nvidia_develop/kasm-lcas-jammy.docker-compose.yaml).
 
-# Direct installation
+# Direct
 If a docker installation does not work well for you, you can install the robot simulation software directly on your PC running Ubuntu OS (also on VM). 
 
  * Install ROS2 Humble following this [tutorial](https://docs.ros.org/en/humble/Installation/Ubuntu-Install-Debians.html). Choose the Desktop Install option (`ros-humble-desktop`).

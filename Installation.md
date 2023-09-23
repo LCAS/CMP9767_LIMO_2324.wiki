@@ -2,7 +2,7 @@
 TBC
 
 # Installation of the Robot Simulator on your own PC
-If a docker installation does not work for you, you can also install the robot simulation software directly on your Operating System. The following instructions assume that you are running [Ubuntu 22.04.3 LTS](https://releases.ubuntu.com/jammy/) natively on your PC or on a virtual machine (e.g. [VMWare Workstation Player](https://www.vmware.com/uk/products/workstation-player.html)). After the OS installation, please ensure that all software updates are completed before commencing to the second step.
+If a docker installation does not work well for you, you can install the robot simulation software directly on your PC. The following instructions assume that you are running [Ubuntu 22.04.3 LTS](https://releases.ubuntu.com/jammy/) natively on your PC or on a virtual machine (e.g. [VMWare Workstation Player](https://www.vmware.com/uk/products/workstation-player.html)). After the OS installation, please ensure that all software updates are completed before commencing the second step.
 
  * Install ROS2 Humble following this [tutorial](https://docs.ros.org/en/humble/Installation/Ubuntu-Install-Debians.html). Choose the Desktop Install option (`ros-humble-desktop`).
 

@@ -1,8 +1,10 @@
+To control the LIMO robot and run the simulator, we are going to use the [ROS2 Humble](https://docs.ros.org/en/humble/index.html) release which runs exclusively on [Ubuntu 22.04.3 LTS](https://releases.ubuntu.com/jammy/). The simulator can either be deployed using a dockerised release of the software or installed directly on your PC or a virtual machine (e.g. [VMWare Workstation Player](https://www.vmware.com/uk/products/workstation-player.html)), depending on how comfortable you feel with each option and also what PC hardware and OS you have at home. If you struggle with any of the following steps, please ask the staff for help during workshops. Please ensure that all software updates on your Ubuntu OS are completed before commencing with the rest of the instructions.
+
 # Running a docker installation
-TBC
+This is probably the easiest option since our docker release includes OS, ROS2 and LIMO robot drivers all pre-installed so after initial deployment the simulator can be used straight away. This setup works best on Linux OS (direct deployment of docker on Windows and MacOS not tested) but its performance might be far from optimal on slower PCs.
 
 # Installation of the Robot Simulator on your own PC
-If a docker installation does not work well for you, you can install the robot simulation software directly on your PC. The following instructions assume that you are running [Ubuntu 22.04.3 LTS](https://releases.ubuntu.com/jammy/) natively on your PC or on a virtual machine (e.g. [VMWare Workstation Player](https://www.vmware.com/uk/products/workstation-player.html)). After the OS installation, please ensure that all software updates are completed before commencing the second step.
+If a docker installation does not work well for you, you can install the robot simulation software directly on your PC running Ubuntu OS (also on VM). 
 
  * Install ROS2 Humble following this [tutorial](https://docs.ros.org/en/humble/Installation/Ubuntu-Install-Debians.html). Choose the Desktop Install option (`ros-humble-desktop`).
 

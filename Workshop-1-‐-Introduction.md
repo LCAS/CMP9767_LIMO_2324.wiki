@@ -17,9 +17,18 @@ The goal of this workshop is to become familiar with the LIMO robot platform whi
  * Simple control tasks.
 
 # 4 Working with the simulator
- * Installation and setup.
- * Starting the simulator.
+ * __Start docker__: On the lab PC, start up the provided container using the [following instructions](https://github.com/LCAS/teaching/wiki/Using-the-Docker-Image#starting-up-your-container). Remember that all of the following steps should be undertaken in the dockerised environment accessible through the browser window (not in the local PC terminal!). 
+ * __Start the simulator__: In the dockerised environment, open the terminal and execute the following commands:
+```
+ros2 launch limo_gazebosim limo_gazebo_diff.launch.py
+```
+Open another terminal tab and start up the simulated camera sensors:
+```
+ros2 launch astra_camera dabai.launch.py
+```
  * Inspection and control.
+
+ * __Shutdow and cleanup__: At the end of the session, please shut down the docker image and, if you store any personal data, clean the home directory by following [these instructions](https://github.com/LCAS/teaching/wiki/Using-the-Docker-Image#after-your-work-shut-everything-down).
 
 # Additional tasks
  * Try out different wheel configurations as described in [Section 1.7](https://github.com/agilexrobotics/limo-doc/blob/master/Limo%20user%20manual(EN).md#17-mode-switching-method) of the manual.

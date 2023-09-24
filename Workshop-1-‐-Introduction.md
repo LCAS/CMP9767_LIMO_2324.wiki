@@ -31,7 +31,3 @@ ros2 launch limo_gazebosim limo_gazebo_diff.launch.py
  * Learn more about the [ROS topics](https://docs.ros.org/en/humble/Tutorials/Beginner-CLI-Tools/Understanding-ROS2-Topics/Understanding-ROS2-Topics.html). Whilst the ROS topics will be covered later in the course, this will give you the first glimpse into various types of LIMO messages.
  * Learn how to create a simple ROS2 [publisher node](https://docs.ros.org/en/humble/Tutorials/Beginner-Client-Libraries/Writing-A-Simple-Py-Publisher-And-Subscriber.html) and modify the example such that it sends a single /cmd_vel command to control LIMO. 
  * Explore other built-in functionalities on the real robot by following the manual (e.g. mapping or vision).
-
-# Tasks for pros
-
-If you are proficient with ROS2, have gone through all the above workshop tasks and would like to contribute to the improved quality of our LIMO software, check out the [software improvement tasks](https://github.com/LCAS/CMP9767_LIMO/wiki/Software-Improvements).

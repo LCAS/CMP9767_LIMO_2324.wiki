@@ -45,7 +45,7 @@ echo "export ROS_LOCALHOST_ONLY=1" >> ~/.bashrc
  * Install the robot simulation software
 ```
 git clone https://github.com/LCAS/limo_ros2
-./build.sh
+cd limo_ros2 && ./build.sh
 ```
  * Run the simulator and check that everything is running as expected
 ```

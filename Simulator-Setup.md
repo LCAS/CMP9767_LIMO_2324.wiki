@@ -35,20 +35,20 @@ git clone https://github.com/libuvc/libuvc.git &&\
     sudo ldconfig  && cd ../.. && rm -rf libuvc*
 ```
  * Setup the ROS2 environment
-```
-echo "source /opt/ros/humble/setup.bash" >> ~/.bashrc
-echo "export ROS_DOMAIN_ID=0" >> ~/.bashrc
-echo "export ROS_LOCALHOST_ONLY=1" >> ~/.bashrc
-. ~/.bashrc
-```
+    ```
+    echo "source /opt/ros/humble/setup.bash" >> ~/.bashrc
+    echo "export ROS_DOMAIN_ID=0" >> ~/.bashrc
+    echo "export ROS_LOCALHOST_ONLY=1" >> ~/.bashrc
+    . ~/.bashrc
+    ```
 
  * Install the robot simulation software
-```
-git clone https://github.com/LCAS/limo_ros2
-cd limo_ros2 && ./build.sh
-```
+    ```
+    git clone https://github.com/LCAS/limo_ros2
+    cd limo_ros2 && ./build.sh
+    ```
  * Run the simulator and check that everything is running as expected
-```
-source install/setup.bash
-ros2 launch limo_gazebosim limo_gazebo_diff.launch.py
-```
+    ```
+    source install/setup.bash
+    ros2 launch limo_gazebosim limo_gazebo_diff.launch.py
+    ```

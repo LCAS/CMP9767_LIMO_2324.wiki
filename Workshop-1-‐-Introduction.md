@@ -45,14 +45,11 @@ Now, VSC will detect the docker environment in `limo_ros2` and will ask you for 
   ## Robot bring up
 
   Now build the ROS2 workspace and launch the robot and its sensors:
-  * In a new docker terminal (`Ctrl` + `Shift` + `'`):
-    ```
-    ./build.sh
-    ```
+  * In a new docker terminal (`Ctrl` + `Shift` + `'`): `./build.sh`
   * In another terminal:
     ```
     # Remember to always source ros workspace in the new terminal
-    . install/setup.bash
+    source install/setup.bash # or simply . install/setup.bash
 
     # Bringup robot
     ros2 launch limo_bringup limo_start.launch.py
@@ -88,10 +85,11 @@ Your robot hardware is up and running! More detailed instructions are included i
 
 # 4 Working with the simulator
 1. __Start docker__: On the lab PC, start up the provided container using the [following instructions](https://github.com/LCAS/teaching/wiki/Using-the-Docker-Image#starting-up-your-container). Remember that all of the following steps should be undertaken in the dockerised environment accessible through the browser window (not in the local PC terminal!). 
+
 2. __Start the simulator__: In the dockerised environment, open the terminal and execute the following commands:
-  ```
-  ros2 launch limo_gazebosim limo_gazebo_diff.launch.py
-  ```
+   ```
+   ros2 launch limo_gazebosim limo_gazebo_diff.launch.py
+   ```
 3. __Inspection and control__: In another terminal window open `rviz2` with the following config file `src/limo_gazebosim/rviz/urdf.rviz`.
 
 4. Repeat the tasks from Section 3 which used the real robot but this time in the simulated environment.

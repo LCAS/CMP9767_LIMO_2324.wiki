@@ -75,30 +75,30 @@ Your robot hardware is up and running! More detailed instructions are included i
 3. Teleoperation. Leave the RVIZ running. In a new terminal start the keyboard teleoperation node `ros2 run teleop_twist_keyboard teleop_twist_keyboard` and drive the robot around using the keyboard. Have fun, but pay attention to other robots and your human fellows, though!
 
 4. Let's now send some basic robot control commands using ROS topics. The robot speed can be controlled by the `/cmd_vel` topic. Use the `ros2 topic pub` functionality to send a single `Twist` message (linear and angular velocity command) as in this example:
-  ```
-  ros2 topic pub --once /cmd_vel geometry_msgs/msg/Twist "{linear: {x: 0.0, y: 0.0, z: 0.0}, angular: {x: 0.0, y: 0.0, z: 0.5}}"
-  ``` 
-  Now, adjust the linear components of the `Twist` message and see the resulting trajectory.
+   ```
+   ros2 topic pub --once /cmd_vel geometry_msgs/msg/Twist "{linear: {x: 0.0, y: 0.0, z: 0.0}, angular: {x: 0.0, y: 0.0, z: 0.5}}"
+   ``` 
+   Now, adjust the linear components of the `Twist` message and see the resulting trajectory.
 
 5. Using your knowledge of the topic publishing issue a series of commands that will drive the robot:
-  * in a circle with a radius of 0.5 m;
-  * in a 1 m square.
+   * in a circle with a radius of 0.5 m;
+   * in a 1 m square.
 
-  Try using as few commands as possible.
+   Try using as few commands as possible.
 
 # 4 Working with the simulator
- * __Start docker__: On the lab PC, start up the provided container using the [following instructions](https://github.com/LCAS/teaching/wiki/Using-the-Docker-Image#starting-up-your-container). Remember that all of the following steps should be undertaken in the dockerised environment accessible through the browser window (not in the local PC terminal!). 
- * __Start the simulator__: In the dockerised environment, open the terminal and execute the following commands:
+1. __Start docker__: On the lab PC, start up the provided container using the [following instructions](https://github.com/LCAS/teaching/wiki/Using-the-Docker-Image#starting-up-your-container). Remember that all of the following steps should be undertaken in the dockerised environment accessible through the browser window (not in the local PC terminal!). 
+2. __Start the simulator__: In the dockerised environment, open the terminal and execute the following commands:
   ```
   ros2 launch limo_gazebosim limo_gazebo_diff.launch.py
   ```
- * __Inspection and control__: In another terminal window open `rviz2` with the following config file `src/limo_gazebosim/rviz/urdf.rviz`.
+3. __Inspection and control__: In another terminal window open `rviz2` with the following config file `src/limo_gazebosim/rviz/urdf.rviz`.
 
- * Repeat the tasks from Section 3 which used the real robot but this time in the simulated environment.
+4. Repeat the tasks from Section 3 which used the real robot but this time in the simulated environment.
 
- * __Shutdow and cleanup__: At the end of the session, shut down the docker image and, if you store any personal data, clean the home directory by following [these instructions](https://github.com/LCAS/teaching/wiki/Using-the-Docker-Image#after-your-work-shut-everything-down).
+5. __Shutdow and cleanup__: At the end of the session, shut down the docker image and, if you store any personal data, clean the home directory by following [these instructions](https://github.com/LCAS/teaching/wiki/Using-the-Docker-Image#after-your-work-shut-everything-down).
 
-# Additional tasks
+# 5 Additional tasks
  * Try out different wheel configurations as described in [Section 1.7](https://github.com/agilexrobotics/limo-doc/blob/master/Limo%20user%20manual(EN).md#17-mode-switching-method) of the manual.
  * Learn more about the [nodes](https://docs.ros.org/en/foxy/Tutorials/Beginner-CLI-Tools/Understanding-ROS2-Nodes/Understanding-ROS2-Nodes.html) and [topics](https://docs.ros.org/en/humble/Tutorials/Beginner-CLI-Tools/Understanding-ROS2-Topics/Understanding-ROS2-Topics.html). Whilst these concepts will be covered later in the course, this will give you a first glimpse into various ROS functionaltiy associated with LIMO.
  * Learn how to create a simple ROS2 [publisher node](https://docs.ros.org/en/humble/Tutorials/Beginner-Client-Libraries/Writing-A-Simple-Py-Publisher-And-Subscriber.html) and modify the example such that it sends a single `/cmd_vel` command to control LIMO from the script. 

@@ -5,43 +5,47 @@ The goal of this workshop is to make you familiar with the LIMO robot platform w
  * If you have a mobile phone, try out the remote controller phone app by following the instructions in [Section 1.8](https://github.com/agilexrobotics/limo-doc/blob/master/Limo%20user%20manual(EN).md#18-instructions-on-operation) of the manual. Try it out and joystick the robot around in different configurations (differential and Ackerman drives). Switch back to the differential drive at the end (orange lights).
 
 # 2 Setup
+This might be a lengthy procedure during first-time use so brace yourselves for some waiting time between the steps. The good news is that the next time this all should be doable in a matter of minutes.
+
   ## IP address
   The robot is connected wirelessly to the lab network (if it is not please ask a member of staff for details). To establish a connection with your LIMO, we need to find out its IP address. Check if the robot's touchscreen keyboard is enabled and if not, select `Show Onboard` from a small four-square icon on the Desktop's top bar. Open the terminal and type `ip a`. Note the `inet` address associated with the `wlan0` device. Note this _limo_IP_ address down. You will need to repeat that procedure at the start of each session.
 
   ## VNC server setup (needed once)
   Find out from a member of staff if your robot is not yet configured for the remote connection. If it is not then perform the following steps:
+
   * Search for the Startup Applications tool and add the vino VNC (Virtual Network Computing) server to the start-up programmes: `Name: vino`, `Command: /usr/lib/vino/vino-server`, `Comment: start VNC server`. Save and close.
+
   * Set the following options in a terminal window:
     ```
     gsettings set org.gnome.Vino prompt-enabled false
     gsettings set org.gnome.Vino authentication-methods '[]'
     gsettings set org.gnome.Vino require-encryption false
     ``` 
+
   * Reboot the robot by issuing the `reboot` command in the terminal.
 
-  ## Remote VNC connection
+## Remote connection
   * Open the VSC on the lab PC and head to the VNC tab (install `vnc-extension` in the Extensions tab if required). Add _limo_IP_ as a server address and connect. You should now see the robot's desktop on your PC monitor and be able to interact with the robot remotely by typing and using the mouse on your PC!
 
-  ## Connect to the robot
-  In VSC, first, connect to the robot by SSH (install `Remote - SSH` in the Extensions tab if required):
-  * Show All Commands (`Ctrl` + `Shift` + `P`) and then start typing `Remote-SSH: Connect to Host…`.
-  * `Add New SSH Host..` `ssh agilex@limo_IP` and `Select SSH configuration file to update:` select `.ssh/config`.
-  * Press `Connect` in the `Host added!` window.
-  * Specify remote platform: `Linux` and enter password: `agx`.
+  * Connect to the robot using SSH. In VSC, first, connect to the robot by SSH (install `Remote - SSH` in the Extensions tab if required):
+    * Show All Commands (`Ctrl` + `Shift` + `P`) and then start typing `Remote-SSH: Connect to Host…`.  
+    * `Add New SSH Host..` `ssh agilex@limo_IP` and `Select SSH configuration file to update:` select `.ssh/config`.
+    * Press `Connect` in the `Host added!` window.
+    * Specify remote platform: `Linux` and enter password: `agx`.
 
-You should be now remotely connected to the robot.
+  You should be now remotely connected to the robot.
 
-  ## Build and run the ROS2 container
+## Build and run the ROS2 container
   The ROS2 functionality for the LIMO robots is wrapped up into a docker container which is provided through [limo_ros2](https://github.com/LCAS/limo_ros2) repository. To connect to the docker in VSC, in Explorer (`Ctrl` + `Shift` + `E`) choose `Open Folder` and check if the `limo_ros2` folder exists on the robot. 
-  * If yes, scroll down and select that folder from the list. Then pull any potential changes from the `limo_ros2` repository by issuing the `git pull` command. 
+  * If yes, scroll down and select that folder from the list. Then pull any potential changes from the `limo_ros2` repository by issuing the `git pull` command from the terminal. 
   * If no, choose `Clone Repository` instead and provide `https://github.com/LCAS/limo_ros2` as the address. Wait for the files to download.
 
 Now, VSC will detect the docker environment in `limo_ros2` and will ask you for the folder to be `Reopen in Container`. This step might take some time to complete if your docker image needs to be pulled first, but after that first time, it should generally not take too long. At the end, your ROS2 docker container is up and running and you can use it as a separate remote machine from VSC. 
 
-  ## Robot bringup
+  ## Robot bring up
 
   Now build the ROS2 workspace and launch the robot and its sensors:
-  * In a new docker terminal (`Ctrl` + `Shft` + `'`):
+  * In a new docker terminal (`Ctrl` + `Shift` + `'`):
     ```
     ./build.sh
     ```
@@ -60,7 +64,7 @@ Now, VSC will detect the docker environment in `limo_ros2` and will ask you for 
     # Bringup camera
     ros2 launch astra_camera dabai.launch.py
     ```
-Your robot hardware is up and running! More detailed instructions are included the [limo_ros2](https://github.com/LCAS/limo_ros2#use-limo_ros2-packages) repository.
+Your robot hardware is up and running! More detailed instructions are included in the [limo_ros2](https://github.com/LCAS/limo_ros2#use-limo_ros2-packages) repository.
 
 # 3 Basic operations
 

@@ -10,7 +10,7 @@ The goal of this workshop is to make you familiar with the LIMO robot platform w
 
   ## VNC server setup (needed once)
   Find out from a member of staff if your robot is not yet configured for the remote connection. If it is not then perform the following steps:
-  * Search for the Startup Applications tool and add the vino VNC server to the start-up programmes: `Name: vino`, `Command: /usr/lib/vino/vino-server`, `Comment: start VNC server`. Save and close.
+  * Search for the Startup Applications tool and add the vino VNC (Virtual Network Computing) server to the start-up programmes: `Name: vino`, `Command: /usr/lib/vino/vino-server`, `Comment: start VNC server`. Save and close.
   * Set the following options in a terminal window:
   ```
   gsettings set org.gnome.Vino prompt-enabled false

@@ -38,8 +38,7 @@ You should be now remotely connected to the robot.
 
 Now, VSC will detect the docker environment in `limo_ros2` and will ask you for the folder to be `Reopen in Container`. This step might take some time to complete if your docker image needs to be pulled first, but after that first time, it should generally not take too long. At the end, your ROS2 docker container is up and running and you can use it as a separate remote machine from VCS. 
 
-# 3 Finally, ROSing around!
-  ## Bringup
+  ## Robot bringup
 
   Now build the ROS2 workspace and launch the robot and its sensors:
   * In a new docker terminal (`Ctrl` + `Shft` + `'`):
@@ -63,28 +62,40 @@ Now, VSC will detect the docker environment in `limo_ros2` and will ask you for 
     ```
 Your robot hardware is up and running! More detailed instructions are included the [limo_ros2](https://github.com/LCAS/limo_ros2#use-limo_ros2-packages) repository.
 
-  ## Basic operations
+# 3 Basic operations
 
-  1. Inspect the robot's nodes and topics by using the `ros2 node` and `ros2 topic` commands (in a new terminal, no need to source this time). When you type the command without any additional arguments, you should see all available options. Display and compare the format of the following topics `/odom`, `/scan`, `/tf` and `/camera/color/image_raw`. You might want to also refer to the official [node](https://docs.ros.org/en/foxy/Tutorials/Beginner-CLI-Tools/Understanding-ROS2-Nodes/Understanding-ROS2-Nodes.html) and [topic](https://docs.ros.org/en/foxy/Tutorials/Beginner-CLI-Tools/Understanding-ROS2-Topics/Understanding-ROS2-Topics.html) tutorials.
+1. Inspect the robot's nodes and topics by using the `ros2 node` and `ros2 topic` commands (in a new terminal, no need to source this time). When you type the command without any additional arguments, you should see all available options. Display and compare the format of the following topics `/odom`, `/scan`, `/tf` and `/camera/color/image_raw`. You might want to also refer to the official [node](https://docs.ros.org/en/foxy/Tutorials/Beginner-CLI-Tools/Understanding-ROS2-Nodes/Understanding-ROS2-Nodes.html) and [topic](https://docs.ros.org/en/foxy/Tutorials/Beginner-CLI-Tools/Understanding-ROS2-Topics/Understanding-ROS2-Topics.html) tutorials.
 
-  2. Now, let us use the graphical visualiser [RVIZ](https://github.com/ros2/rviz) to look at the robot and its sensor topics. Start by typing `rviz2 -d src/limo_description/rviz/model_sensors_real.rviz` which uses a pre-defined configuration file, and you should see the interface with a robot model and its sensor data displayed in the robot's touch screen (and your VNC screen too!). To get familiar with the interface, adjust the laser scan visualisation options and see how these affect the output. Try to add new visualisation for sensors not included in the provided configuration (e.g. odometry).
+2. Now, let us use the graphical visualiser [RVIZ](https://github.com/ros2/rviz) to look at the robot and its sensor topics. Start by typing `rviz2 -d src/limo_description/rviz/model_sensors_real.rviz` which uses a pre-defined configuration file, and you should see the interface with a robot model and its sensor data displayed in the robot's touch screen (and your VNC screen too!). To get familiar with the interface, adjust the laser scan visualisation options and see how these affect the output. Try to add new visualisation for sensors not included in the provided configuration (e.g. odometry).
 
- * Teleoperation.
- * Sending basic commands.
- * Simple control tasks.
+3. Teleoperation. Leave the RVIZ running. In a new terminal start the keyboard teleoperation node `ros2 run teleop_twist_keyboard teleop_twist_keyboard` and drive the robot around using the keyboard. Have fun, but pay attention to other robots and your human fellows, though!
+
+4. Let's now send some basic robot control commands using ROS topics. The robot speed can be controlled by the `/cmd_vel` topic. Use the `ros2 topic pub` functionality to send a single `Twist` message (linear and angular velocity command) as in this example:
+  ```
+  ros2 topic pub --once /cmd_vel geometry_msgs/msg/Twist "{linear: {x: 0.0, y: 0.0, z: 0.0}, angular: {x: 0.0, y: 0.0, z: 0.5}}"
+  ``` 
+  Now, adjust the linear components of the `Twist` message and see the resulting trajectory.
+
+5. Using your knowledge of the topic publishing issue a series of commands that will drive the robot:
+  * in a circle with a radius of 0.5 m;
+  * in a 1 m square.
+
+  Try using as few commands as possible.
 
 # 4 Working with the simulator
  * __Start docker__: On the lab PC, start up the provided container using the [following instructions](https://github.com/LCAS/teaching/wiki/Using-the-Docker-Image#starting-up-your-container). Remember that all of the following steps should be undertaken in the dockerised environment accessible through the browser window (not in the local PC terminal!). 
  * __Start the simulator__: In the dockerised environment, open the terminal and execute the following commands:
-```
-ros2 launch limo_gazebosim limo_gazebo_diff.launch.py
-```
- * __Inspection and control__: In another terminal window open `rviz2` and load the following config file.
+  ```
+  ros2 launch limo_gazebosim limo_gazebo_diff.launch.py
+  ```
+ * __Inspection and control__: In another terminal window open `rviz2` with the following config file `src/limo_gazebosim/rviz/urdf.rviz`.
+
+ * Repeat the tasks from Section 3 which used the real robot but this time in the simulated environment.
 
  * __Shutdow and cleanup__: At the end of the session, shut down the docker image and, if you store any personal data, clean the home directory by following [these instructions](https://github.com/LCAS/teaching/wiki/Using-the-Docker-Image#after-your-work-shut-everything-down).
 
 # Additional tasks
  * Try out different wheel configurations as described in [Section 1.7](https://github.com/agilexrobotics/limo-doc/blob/master/Limo%20user%20manual(EN).md#17-mode-switching-method) of the manual.
- * Learn more about the [ROS topics](https://docs.ros.org/en/humble/Tutorials/Beginner-CLI-Tools/Understanding-ROS2-Topics/Understanding-ROS2-Topics.html). Whilst the ROS topics will be covered later in the course, this will give you the first glimpse into various types of LIMO messages.
- * Learn how to create a simple ROS2 [publisher node](https://docs.ros.org/en/humble/Tutorials/Beginner-Client-Libraries/Writing-A-Simple-Py-Publisher-And-Subscriber.html) and modify the example such that it sends a single /cmd_vel command to control LIMO. 
- * Explore other built-in functionalities on the real robot by following the manual (e.g. mapping or vision).
+ * Learn more about the [nodes](https://docs.ros.org/en/foxy/Tutorials/Beginner-CLI-Tools/Understanding-ROS2-Nodes/Understanding-ROS2-Nodes.html) and [topics](https://docs.ros.org/en/humble/Tutorials/Beginner-CLI-Tools/Understanding-ROS2-Topics/Understanding-ROS2-Topics.html). Whilst these concepts will be covered later in the course, this will give you a first glimpse into various ROS functionaltiy associated with LIMO.
+ * Learn how to create a simple ROS2 [publisher node](https://docs.ros.org/en/humble/Tutorials/Beginner-Client-Libraries/Writing-A-Simple-Py-Publisher-And-Subscriber.html) and modify the example such that it sends a single `/cmd_vel` command to control LIMO from the script. 
+ * Explore other built-in functionalities on the real robot by following the manual (e.g. lcoalisation, mapping or vision).

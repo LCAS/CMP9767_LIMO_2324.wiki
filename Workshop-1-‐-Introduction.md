@@ -6,7 +6,7 @@ The goal of this workshop is to make you familiar with the LIMO robot platform w
 
 # 2 Setup
   ## IP address
-  The robot is connected wirelessly to the lab network (if it is not please ask a member of staff for details). To establish a connection with your LIMO, we need to find out its IP address. Check if the touchpad keyboard is enabled and if not, select `Show Onboard` from a small four-square icon on the Desktop's top bar. Open the terminal and type `ip a`. Note the `inet` address associated with the `wlan0` device. Note this _limo_IP_ address down. You will need to repeat that procedure at the start of each session.
+  The robot is connected wirelessly to the lab network (if it is not please ask a member of staff for details). To establish a connection with your LIMO, we need to find out its IP address. Check if the robot's touchscreen keyboard is enabled and if not, select `Show Onboard` from a small four-square icon on the Desktop's top bar. Open the terminal and type `ip a`. Note the `inet` address associated with the `wlan0` device. Note this _limo_IP_ address down. You will need to repeat that procedure at the start of each session.
 
   ## VNC server setup (needed once)
   Find out from a member of staff if your robot is not yet configured for the remote connection. If it is not then perform the following steps:

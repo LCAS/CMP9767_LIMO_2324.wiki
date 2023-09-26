@@ -1,4 +1,4 @@
-The goal of this workshop is to make you familiar with the LIMO robot platform which will be used throughout all remaining workshop sessions. This includes the robot's components and functionality, tools for remote operation, software development and simulation. We are going to use Visual Studio Code (VCS) which will serve as a development platform but also enable remote interaction with the robot. It is a fairly intuitive development environment but you might want to refer to some [docs](https://code.visualstudio.com/docs) if some of the concepts are not very clear.
+The goal of this workshop is to make you familiar with the LIMO robot platform which will be used throughout all remaining workshop sessions. This includes the robot's components and functionality, tools for remote operation, software development and simulation. We are going to use Visual Studio Code (VSC) which will serve as a development platform but also enable remote interaction with the robot. It is a fairly intuitive development environment but you might want to refer to some [docs](https://code.visualstudio.com/docs) if some of the concepts are not very clear.
 
 # 1 Get to know your LIMO
  * Check the [manufacturer's webpage](https://global.agilex.ai/products/limo) and read Sections 1.1-1.6 of the [manual](https://github.com/agilexrobotics/limo-doc/blob/master/Limo%20user%20manual(EN).md) whilst inspecting the real robot and its components.
@@ -32,11 +32,11 @@ The goal of this workshop is to make you familiar with the LIMO robot platform w
 You should be now remotely connected to the robot.
 
   ## Build and run the ROS2 container
-  The ROS2 functionality for the LIMO robots is wrapped up into a docker container which is provided through [limo_ros2](https://github.com/LCAS/limo_ros2) repository. To connect to the docker in VCS, in Explorer (`Ctrl` + `Shift` + `E`) choose `Open Folder` and check if the `limo_ros2` folder exists on the robot. 
+  The ROS2 functionality for the LIMO robots is wrapped up into a docker container which is provided through [limo_ros2](https://github.com/LCAS/limo_ros2) repository. To connect to the docker in VSC, in Explorer (`Ctrl` + `Shift` + `E`) choose `Open Folder` and check if the `limo_ros2` folder exists on the robot. 
   * If yes, scroll down and select that folder from the list. Then pull any potential changes from the `limo_ros2` repository by issuing the `git pull` command. 
   * If no, choose `Clone Repository` instead and provide `https://github.com/LCAS/limo_ros2` as the address. Wait for the files to download.
 
-Now, VSC will detect the docker environment in `limo_ros2` and will ask you for the folder to be `Reopen in Container`. This step might take some time to complete if your docker image needs to be pulled first, but after that first time, it should generally not take too long. At the end, your ROS2 docker container is up and running and you can use it as a separate remote machine from VCS. 
+Now, VSC will detect the docker environment in `limo_ros2` and will ask you for the folder to be `Reopen in Container`. This step might take some time to complete if your docker image needs to be pulled first, but after that first time, it should generally not take too long. At the end, your ROS2 docker container is up and running and you can use it as a separate remote machine from VSC. 
 
   ## Robot bringup
 

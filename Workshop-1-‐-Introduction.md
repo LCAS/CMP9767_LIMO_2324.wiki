@@ -1,12 +1,28 @@
-The goal of this workshop is to become familiar with the LIMO robot platform which will be used throughout all remaining workshop sessions. This includes the robot's components and functionality, tools for remote operation and simulation. 
+The goal of this workshop is to make you familiar with the LIMO robot platform which will be used throughout all remaining workshop sessions. This includes the robot's components and functionality, tools for remote operation, software development and simulation. We are going to use Visual Studio Code environment which will serve as a development platform but also enable remote interaction with the robot. It is a fairly intuitive environment but you might want to refer to some [Getting Started](https://code.visualstudio.com/docs) notes before you start.
 
 # 1 Get to know your LIMO
  * Check the [manufacturer's webpage](https://global.agilex.ai/products/limo) and read Sections 1.1-1.6 of the [manual](https://github.com/agilexrobotics/limo-doc/blob/master/Limo%20user%20manual(EN).md) whilst inspecting the real robot and its components.
- * If you have a mobile phone, try out the remote controller phone app by following the instructions in [Section 1.8](https://github.com/agilexrobotics/limo-doc/blob/master/Limo%20user%20manual(EN).md#18-instructions-on-operation) of the manual. Try it out and joystick the robot around.
+ * If you have a mobile phone, try out the remote controller phone app by following the instructions in [Section 1.8](https://github.com/agilexrobotics/limo-doc/blob/master/Limo%20user%20manual(EN).md#18-instructions-on-operation) of the manual. Try it out and joystick the robot around in different configurations (differential and Ackerman drives). Switch back to the differential drive at the end (orange lights).
 
 # 2 Remote connection
- * The robot can be programmed directly either by typing on the touch screen (very tedious) or through a remote connection. The robot needs to be connected to the `Robot` wireless network so that it becomes visible in the local network.
- * Remote connection basics.
+  ## IP address
+  The robot is connected wirelessly to the lab network (if it is not please ask a member of staff for details). To establish a connection with your LIMO, we need to find out its IP address. Check if the touchpad keyboard is enabled and if not, select `Show Onboard` from a small four-square icon on the Desktop's top bar. Open the terminal and type `ip a`. Note the `inet` address associated with the `eth0` device. Note this IP address down. You will need to repeat that procedure at the start of each session.
+
+  ## VNC server setup (needed once)
+  Find out from a member of staff if your robot is not yet configured for the remote connection. If it is not then perform the following steps:
+  * Search for the Startup Applications tool and add the vino VNC server to the start-up programmes: `Name: vino`, `Command: /usr/lib/vino/vino-server`, `Comment: start VNC server`. Save and close.
+  * Set the following options in a terminal window:
+  ```
+  gsettings set org.gnome.Vino prompt-enabled false
+  gsettings set org.gnome.Vino authentication-methods '[]'
+  gsettings set org.gnome.Vino require-encryption false
+  ``` 
+  * Reboot the robot by issuing the `reboot` command in the terminal.
+
+  ## Visual Studio Code 
+  * Remote VNC connection: Open the VSC on the lab PC and head to the VNC tab (install the `vnc-extension` in the Extensions tab if required). Add the robot's IP as a sever address and connect. You should now see the robot's desktop and be able to interact with the robot remotely by typing and using the mouse on your PC!
+
+# 3 Build the container.
  * Start the ROS2 container.
  * In the container, launch ROS2 robot drivers by following instructions presented in the [limo_ros2](https://github.com/LCAS/limo_ros2#use-limo_ros2-packages) repository. Build the workspace and bring the robot and camera up only at this time.
 

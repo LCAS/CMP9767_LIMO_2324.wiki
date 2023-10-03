@@ -8,8 +8,11 @@ The goal of this workshop is to make you familiar with the LIMO robot platform w
 This might be a lengthy procedure during first-time use so brace yourselves for some waiting time between the steps. The good news is that the next time this all should be doable in a matter of minutes.
 
   ## IP address
-  The robot is connected wirelessly to the lab network (if it is not please ask a member of staff for details). To establish a connection with your LIMO, we need to find out its IP address. Check if the robot's touchscreen keyboard is enabled and if not, select `Show Onboard` from a small four-square icon on the Desktop's top bar. Open the terminal and type `ip a`. Note the `inet` address associated with the `wlan0` device. Note this _limo_IP_ address down. You will need to repeat that procedure at the start of each session.
+  The robot is connected wirelessly to the lab network (if it is not please ask a member of staff for details). To establish a connection with your LIMO, we need to find out its IP address. Open the terminal and type `ip a` using the robot's touchscreen keyboard (see next paragraph on how to switch it on). Note the `inet` address associated with the `wlan0` device. Note this _limo_IP_ address down. You will need to repeat that procedure at the start of each session.
 
+  To enable the robot's touchscreen keyboard, first check if there is a small four-square icon on the desktop's top bar and if yes, select `Show Onboard`. If not, this can be enabled from `Settings`(a "power-cog" icon on the very right side of the top bar)`/System Seetings.../Universal Access/Typing/On Screen Keyboard`. 
+
+<!--
   ## VNC server setup (needed once)
   Find out from a member of staff if your robot is not yet configured for the remote connection. If it is not then perform the following steps:
 
@@ -23,7 +26,7 @@ This might be a lengthy procedure during first-time use so brace yourselves for 
     ``` 
 
   * Reboot the robot by issuing the `reboot` command in the terminal.
-
+-->
 ## Remote connection
   * Open the VSC on the lab PC and head to the VNC tab (install `vnc-extension` in the Extensions tab if required). Add _limo_IP_ as a server address and connect. You should now see the robot's desktop on your PC monitor and be able to interact with the robot remotely by typing and using the mouse on your PC!
 
@@ -48,18 +51,13 @@ Now, VSC will detect the docker environment in `limo_ros2` and will ask you for 
   * In a new docker terminal (`Ctrl` + `Shift` + `'`): `./build.sh`
   * In another terminal:
     ```
-    # Remember to always source ros workspace in the new terminal
-    source install/setup.bash # or simply . install/setup.bash
-
-    # Bringup robot
-    ros2 launch limo_bringup limo_start.launch.py
+    # source the workspace and bringup robot
+    . install/setup.bash && ros2 launch limo_bringup limo_start.launch.py
     ```
   * In another terminal:
     ```
-    . install/setup.bash
-
-    # Bringup camera
-    ros2 launch astra_camera dabai.launch.py
+    # source the workspace and bringup the camera
+    . install/setup.bash && ros2 launch astra_camera dabai.launch.py
     ```
 Your robot hardware is up and running! More detailed instructions are included in the [limo_ros2](https://github.com/LCAS/limo_ros2#use-limo_ros2-packages) repository.
 

@@ -17,8 +17,7 @@
     * If you wonder how to get from `ranges` to coordinates, the community is never far away: https://answers.ros.org/question/304562/x-y-and-z-coordinates-in-laserscan/
     * (*optional*) For the fun of it, transform the `PoseStamped` from the robot that perceived it, into the `base_link` of the other robot and print on the screen.
 
-# Task 3: Tutorial to create a ROS workspace and package 
-
+# Task 3: Tutorial to create a ROS workspace and package
 * Basically, follow https://docs.ros.org/en/humble/Tutorials/Beginner-Client-Libraries/Creating-A-Workspace/Creating-A-Workspace.html 
  * e.g. create a directory `cmp9767m_ws` as the root of your workspace
 * Optional (only if you feel confident enough in ROS, not essential):

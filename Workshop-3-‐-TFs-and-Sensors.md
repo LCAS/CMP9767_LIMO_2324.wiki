@@ -30,3 +30,13 @@
   * you may want to include here the `tflistener` or the `mover script, or even the script you wrote as part of Workshop 2
 
 **Always Please make sure you keep this implementation safe (i.e. commit it to GitHub)**
+
+# Sneak Peak (optional): Fun with OpenCV and ROS
+
+THIS IS PURELY OPTIONAL. ONLY ENGAGE IF THE ABOVE ALL WORKS. IT'S TO GIVE YOU SOMETHING TO EXPLORE FURTHER.
+
+## Some coding practice in Python using `cv_bridge`
+
+1. create a catkin package `my_opencv_test`, which should depend on `cv_bridge` and `rospy` (remember how to do that?)
+1. be inspired by the implementation of [`opencv_test.py`](https://github.com/LCAS/CMP9767_LIMO/blob/main/uol_cmp9767_tutorial/uol_cmp9767_tutorial/opencv_test.py) and code some small piece of python code that subscribes to the simulated cameras of your Thorvald robot, and e.g. masks out any green stuff in the image
+1. (optional) also publish the result from the above operation

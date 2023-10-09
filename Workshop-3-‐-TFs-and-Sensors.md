@@ -1,8 +1,3 @@
-# Task 0: Update system
-
-* no update should be necessary, but check back on [last week's instructions](https://github.com/LCAS/CMP9767_LIMO/wiki/Workshop-1-%E2%80%90-Introduction) to ensure you have the working system: 
-* __ALSO, THIS WEEK IS A GOOD TIME TO CATCH UP WITH PREVIOUS WEEKS IF YOU STILL HAVE TO!__
-
 # Task 1: Sensors (fairly quick, no more than 15 minutes on this!)
 
 * Try the simulation environment (You will know how to start it, right?) or the real robot
@@ -21,3 +16,17 @@
     * First, answer which frame the laser scans are in!
     * If you wonder how to get from `ranges` to coordinates, the community is never far away: https://answers.ros.org/question/304562/x-y-and-z-coordinates-in-laserscan/
     * (*optional*) For the fun of it, transform the `PoseStamped` from the robot that perceived it, into the `base_link` of the other robot and print on the screen.
+
+# Task 3: Tutorial to create a ROS workspace and package 
+
+* Basically, follow https://docs.ros.org/en/humble/Tutorials/Beginner-Client-Libraries/Creating-A-Workspace/Creating-A-Workspace.html 
+ * e.g. create a directory `cmp9767m_ws` as the root of your workspace
+* Optional (only if you feel confident enough in ROS, not essential):
+  * Discuss the dependencies you may need and consider
+  * Complete the `package.xml` with your own information,
+* look at [useful resources](https://github.com/LCAS/CMP9767_LIMO/wiki/Useful-Resources#software-engineering--version-control-system-git)  if you don't know git workflows
+* decide on a name for your repository and create it to keep all your work in it (e.g, `cmp9767_code`) - you may want to follow the [official instructions](https://docs.ros.org/en/humble/Tutorials/Beginner-Client-Libraries/Creating-Your-First-ROS2-Package.html).
+* add your own package(s) to the repository and keep track of *all* developments there. Only add your implementation to your source code repository (what is under `src/` in your workspace)
+  * you may want to include here the `tflistener` or the `mover script, or even the script you wrote as part of Workshop 2
+
+**Always Please make sure you keep this implementation safe (i.e. commit it to GitHub)**

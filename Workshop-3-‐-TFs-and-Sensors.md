@@ -1,3 +1,7 @@
+# Task 0: Launch the robot
+
+Please refer to [Workshop 1](https://github.com/LCAS/CMP9767_LIMO/wiki/Workshop-1-%E2%80%90-Introduction) if you don't remember what steps are required for starting your LIMO robot and all its sensors!
+
 # Task 1: Sensors (fairly quick, no more than 15 minutes on this!)
 
 * Try the simulation environment (You will know how to start it, right?) or the real robot

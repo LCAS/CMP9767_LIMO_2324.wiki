@@ -9,6 +9,7 @@
 # Task 2: TF tree and sensing
 
 1. Display the *tf tree* of the LIMO robot (`ros2 run rqt_tf_tree rqt_tf_tree`), explain what a *frame* is (http://wiki.ros.org/tf might help, as might this [scientific paper](http://wiki.ros.org/Papers/TePRA2013_Foote?action=AttachFile&do=view&target=TePRA2013_Foote.pdf))
+( If rqt_tf_tree is not installed. install with `sudo apt update && sudo apt install ros2-humble-rqt-tf-tree`
 1. find a way to display the position of the robot's camera (which frame does it have?) in global (`/odom`) coordinates
     * you may either implement Python code, following the [TranformListener example](https://docs.ros.org/en/humble/Tutorials/Intermediate/Tf2/Writing-A-Tf2-Listener-Py.html) or the given [`tf_listener.py`](https://github.com/LCAS/CMP9767_LIMO/blob/main/uol_cmp9767_tutorial/uol_cmp9767_tutorial/tf_listener.py), or
     * figure out how to use a command-line tool: `ros2 run tf2_ros tf_echo`

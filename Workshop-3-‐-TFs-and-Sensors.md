@@ -22,6 +22,7 @@ Please refer to [Workshop 1](https://github.com/LCAS/CMP9767_LIMO/wiki/Workshop-
     * If you wonder how to get from `ranges` to coordinates, the community is never far away: https://answers.ros.org/question/304562/x-y-and-z-coordinates-in-laserscan/
 
 # Task 3: Tutorial to create a ROS workspace and package
+
 * Basically, follow https://docs.ros.org/en/humble/Tutorials/Beginner-Client-Libraries/Creating-A-Workspace/Creating-A-Workspace.html 
  * e.g. create a directory `cmp9767m_ws` as the root of your workspace
 * Optional (only if you feel confident enough in ROS, not essential):

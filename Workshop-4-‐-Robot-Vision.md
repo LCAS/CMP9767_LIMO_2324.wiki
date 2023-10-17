@@ -21,7 +21,7 @@ Make sure you have worked through the main workshops to date, in particular, mak
 * Publish and visualise the result from the above operation (e.g. publish your own ROS image from your OpenCV image, and display it in something like `rqt_image_view`)
 
 
-# Task 3: More fun with Computer Vision (_optional_) 
+# Task 2: More fun with Computer Vision (_optional_) 
 
 These tasks benefit from a live camera stream. Therefore attempt these tasks if you either have access to the camera or a suitable video stream.
 

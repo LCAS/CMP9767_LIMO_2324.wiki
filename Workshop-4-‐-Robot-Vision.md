@@ -16,7 +16,7 @@ Make sure you have worked through the main workshops to date, in particular, mak
 
 ## Coding practice in Python using `cv_bridge`
 
-* create a catkin package `my_opencv_test`, which should depend on `cv_bridge` and `rclpy` (remember how to do that?)
+* create a catkin package `my_opencv_test`, which should depend on `cv_bridge` and `rclpy` (remember how to do that? - [HINT](https://docs.ros.org/en/humble/Tutorials/Beginner-Client-Libraries/Creating-Your-First-ROS2-Package.html))
 * be inspired by the following example [`opencv_test.py`](https://github.com/LCAS/CMP9767_LIMO/blob/main/uol_cmp9767_tutorial/uol_cmp9767_tutorial/opencv_test.py) and code some small piece of python code that subscribes to the camera of your LIMO robot, and e.g. masks out any specific color in the image. For masking out, the OpenCV function [`inRange`](https://docs.opencv.org/3.4/da/d97/tutorial_threshold_inRange.html) can be quite handy as also used in [this code](https://github.com/LCAS/teaching/blob/42132582719f52c6e941b2d7eb372715a530f856/cmp3103m-code-fragments/scripts/color_contours.py#L33-L35)
 * Publish and visualise the result from the above operation (e.g. publish your own ROS image from your OpenCV image, and display it in something like `rqt_image_view`)
 

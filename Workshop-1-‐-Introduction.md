@@ -90,7 +90,7 @@ Your robot hardware is up and running! More detailed instructions are included i
    ```
 3. __Inspection and control__: In another terminal window open `rviz2` with the following config file `src/limo_gazebosim/rviz/urdf.rviz`. Things are slightly different for the Kasm simulator ONLY. The correct rviz2 can be launched using the correct description file using the command;
 ```
-rviz2 -d /opt/ros/lcas-addons/src/limo_ros2/src/limo_gazebosim/rviz/urdf.rviz
+rviz2 -d /opt/ros/lcas_addons/src/limo_ros2/src/limo_gazebosim/rviz/urdf.rviz
 ```
 4. Repeat the tasks from Section 3 which used the real robot but this time in the simulated environment.
 

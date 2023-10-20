@@ -37,7 +37,7 @@ The following instructions do apply either if you are developing a solution on a
     ```bash
     ros2 pkg create --build-type ament_python <package_name>
     ```
-  * you may want to include here the `tflistener` or the `mover script, or even the script you wrote as part of Workshop 2
+  * you may want to include here the `tflistener` or the `mover` script, or even the script you wrote as part of Workshop 2
 
   **Always Please make sure you keep this implementation safe (i.e. commit it to GitHub) - to help you in that, look at [useful resources](https://github.com/LCAS/CMP9767_LIMO/wiki/Useful-Resources#software-engineering--version-control-system-git)  if you don't know git workflows**
 

@@ -6,7 +6,7 @@
  * [Workshop 1 - Introduction](https://github.com/LCAS/CMP9767_LIMO/wiki/Workshop-1-%E2%80%90-Introduction)
  * [Workshop 2 - Introspecting your robot](https://github.com/LCAS/CMP9767_LIMO/wiki/Workshop-2-%E2%80%90-Introspecting-your-robot)
  * [Workshop 3 - TF and Sensors](https://github.com/LCAS/CMP9767_LIMO/wiki/Workshop-3-%E2%80%90-TFs-and-Sensors)
- * [Workshop 4 - Vision Sensors](https://github.com/LCAS/CMP9767_LIMO/wiki/Workshop-4-%E2%80%90-Robot-Vision)
+ * [Workshop 4 - Vision Sensors](https://github.com/LCAS/CMP9767_LIMO/wiki/Workshop-4-%E2%80%90-Vision-Sensors)
  * [Workshop 5 - Simulation and workspaces](https://github.com/LCAS/CMP9767_LIMO/wiki/Workshop-5-%E2%80%90-Simulation-and-workspaces)
 
 ## Troubleshooting

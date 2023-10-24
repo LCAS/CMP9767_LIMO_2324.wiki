@@ -1,5 +1,3 @@
-Work in progress!
-
 # Environment
 The basic assignment setup includes our LIMO robot with a [driving arena](https://github.com/agilexrobotics/limo-doc/blob/master/Limo%20Simulation%20Table%20Manual.pdf). Due to space restrictions in our teaching labs, we will use half of the arena (parts 1-8) only. This setup is also implemented in simulation (see these [instructions](https://github.com/LCAS/CMP9767_LIMO/wiki/Workshop-5-%E2%80%90-Simulation-and-workspaces) for details). There are two variants of the environment: one with simple and visually distinct potholes (left image) and the other with a more realistic pothole appearance (right image).
 

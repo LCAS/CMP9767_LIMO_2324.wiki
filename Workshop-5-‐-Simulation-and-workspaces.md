@@ -45,3 +45,21 @@ The following instructions do apply either if you are developing a solution on a
     ```bash
     rm -r $HOME/cmp9767_ws
     ```
+
+# Task 3 (option) - Start moving the robot autonomously
+
+For this task, you are required to work in simulation for the time being.
+
+1. Launch the simulation in the same way you did for Task #1.
+
+2. Launche the navigation stack by invoking the following command
+   ```bash
+   ros2 launch limo_navigation limo_navigation.launch.py  
+   ```
+3. Notice how obstacles got inflated by a safety area which is not traversable by the robot. You can read more about it [here](http://wiki.ros.org/costmap_2d).
+
+4. Try to send a robot goal by using the `2D Goal Pose` button in the top bar in Rviz. A green arrow will appear at the point where you click on your mouse, and releasing the click the new goal will be sent to the robot.
+
+5. Appreciate how your robot will never traverse the inflated area.
+
+6. Inspect the tf_tree to see how it changed since the previous workshops, and inspect any new topics you may see in console.

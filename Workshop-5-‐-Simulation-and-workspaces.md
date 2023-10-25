@@ -9,9 +9,9 @@ Depending if you are working on a Lab's machine or on your own computer, you may
    ros2 launch limo_gazebosim limo_gazebo_diff.launch.py
    ```
 3. __Inspection and control__: In another terminal window open `rviz2` with the following config file `src/limo_gazebosim/rviz/urdf.rviz`. Things are slightly different for the Kasm simulator ONLY. The correct rviz2 can be launched using the correct description file (the following one works only if working in Docker, please modify it accordingly if working with a native installation) using the command:
-```
-rviz2 -d /opt/ros/lcas_addons/src/limo_ros2/src/limo_gazebosim/rviz/urdf.rviz
-```
+   ```
+   rviz2 -d /opt/ros/lcas_addons/src/limo_ros2/src/limo_gazebosim/rviz/urdf.rviz
+   ```
 4. Perform some of the tasks provided in the previous weeks inside the simulator (e.g., visualising sensor data in Rviz, tele-operating the robot, inspecting TF-tree).
 
 5. __Shutdow and cleanup__: At the end of the session, shut down the docker image and, if you store any personal data, clean the home directory by following [these instructions](https://github.com/LCAS/teaching/wiki/Using-the-Docker-Image#after-your-work-shut-everything-down).

@@ -23,14 +23,14 @@ The following instructions do apply either if you are developing a solution on a
 1. Basically, follow https://docs.ros.org/en/humble/Tutorials/Beginner-Client-Libraries/Creating-A-Workspace/Creating-A-Workspace.html 
  * e.g. create a directory `cmp9767_ws` as the root of your workspace. Usually, this is located in the `home` directory of your system
     ```bash
-    mkdir -p $HOME/cmp9767_ws/
+    mkdir -p $HOME/cmp9767_ws/src
     ```
 2. Optional (only if you feel confident enough in ROS, not essential):
   * Discuss the dependencies you may need and consider
   * Complete the `package.xml` with your own information,
 3. decide on a name for your repository and create it to keep all your work in it (e.g, `cmp9767_code`) - you may want to follow the [official instructions](https://docs.ros.org/en/humble/Tutorials/Beginner-Client-Libraries/Creating-Your-First-ROS2-Package.html).
     ```bash
-    cd $HOME/cmp9767_ws/
+    cd $HOME/cmp9767_ws/src
     mkdir cmp9767_code
     ```
 4. add your own package(s) to the repository and keep track of *all* developments there. Only add your implementation to your source code repository (what is under `src/` in your workspace)

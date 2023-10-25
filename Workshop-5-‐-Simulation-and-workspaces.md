@@ -32,6 +32,7 @@ The following instructions do apply either if you are developing a solution on a
     ```bash
     cd $HOME/cmp9767_ws/src
     mkdir cmp9767_code
+    cd cmp9767_code
     ```
 4. add your own package(s) to the repository and keep track of *all* developments there. Only add your implementation to your source code repository (what is under `src/` in your workspace)
     ```bash

@@ -6,7 +6,7 @@ The basic assignment setup includes our LIMO robot with a [driving arena](https:
 
 These new simulation environments can be used with our simulation setup as follows:
 ```
-ros2 launch limo_gazebosim limo_gazebo_diff.launch.py world:=src/limo_gazebosim/worlds/pothole_simple.world
+ros2 launch limo_gazebosim limo_gazebo_diff.launch.py world:=src/limo_gazebosim/worlds/potholes_simple.world
 ```
-If you run the simulation from the docker image you will need to provide the full path to the world which is located at `/opt/ros/lcas_addons/src/limo_ros2/src/limo_gazebosim/worlds/pothole_simple.world`.
+If you run the simulation from the docker image you will need to provide the full path to the world which is located at `/opt/ros/lcas_addons/src/limo_ros2/src/limo_gazebosim/worlds/potholes_simple.world`.
 

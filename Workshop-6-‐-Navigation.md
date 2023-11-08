@@ -32,7 +32,7 @@ For this task, you are required to work in simulation for the time being.
 
 1. Inspect the `limo_navigation/params/nav2_params.yaml` file and change the values for `inflation_radius` layer such that the robot does not get stuck near the walls. This change will be reflected the next time you launch the simulation.
 
-    1.1 These values can be dynamically reconfigured on the fly by opening `rqt` from the console and then from the menu bar `Plugins/Configuration/Dynamic Reconfigure`. Please select global_costamp or local_costamp in the menu on the left and you should be able to visualise all the parameters you can change.
+    1.1 These values can be dynamically reconfigured on the fly by opening `ros2 run rqt_gui rqt_gui` or by simply typing `rqt` from the console and then from the menu bar `Plugins/Configuration/Dynamic Reconfigure`. Please select global_costamp or local_costamp in the menu on the left and you should be able to visualise all the parameters you can change.
 
 1. In the simulator, place an obstacle in front of the robot and issue a navigation goal in a straight line behind the obstacle. Note the behaviour of the robot. For the local costmap, change values of the `inflation_layer` and `obstacle_layer` to ensure the safe operation of the robot in the presence of local obstacles.
 

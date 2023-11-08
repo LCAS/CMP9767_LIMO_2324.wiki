@@ -26,13 +26,15 @@ For this task, you are required to work in simulation for the time being.
 
 # Task 3 - Obstacle avoidance
 
+1. Add to rviz the local and costmaps, setting their visualization style from `map` to `costmap`.
+
 1. Navigate close to the map borders and investigate if the robot can operate safely in the presence of borders. 
 
-2. Inspect the `limo_navigation/params/nav2_params.yaml` file and change the values for `inflation_radius` layer such that the robot does not get stuck near the walls. This change will be reflected the next time you launch the simulation.
+1. Inspect the `limo_navigation/params/nav2_params.yaml` file and change the values for `inflation_radius` layer such that the robot does not get stuck near the walls. This change will be reflected the next time you launch the simulation.
 
-    2.1 These values can be dynamically reconfigured on the fly by opening `rqt` from the console and then from the menu bar `Plugins/Configuration/Dynamic Reconfigure`. Please select global_costamp or local_costamp in the menu on the left and you should be able to visualise all the parameters you can change.
+    1.1 These values can be dynamically reconfigured on the fly by opening `rqt` from the console and then from the menu bar `Plugins/Configuration/Dynamic Reconfigure`. Please select global_costamp or local_costamp in the menu on the left and you should be able to visualise all the parameters you can change.
 
-3. In the simulator, place an obstacle in front of the robot and issue a navigation goal in a straight line behind the obstacle. Note the behaviour of the robot. For the local costmap, change values of the `inflation_layer` and `obstacle_layer` to ensure the safe operation of the robot in the presence of local obstacles.
+1. In the simulator, place an obstacle in front of the robot and issue a navigation goal in a straight line behind the obstacle. Note the behaviour of the robot. For the local costmap, change values of the `inflation_layer` and `obstacle_layer` to ensure the safe operation of the robot in the presence of local obstacles.
 
 # Task 4 - (Global) Planner
 In rviz, issue 2D navigation goal commands and inspect the global trajectory. Place an obstacle in front of the robot and check if that affects the global path. Modify the global re-planning using different values (e.g., 5, 10, 20s) by modifying the `expected_planner_frequency` parameter, and note the differences in the planning behaviour. Inspect the optimisation potential in rviz.

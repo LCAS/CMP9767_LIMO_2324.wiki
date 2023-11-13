@@ -1,12 +1,15 @@
 # Task 1 - Adaptive Monte Carlo Localization (AMCL)
 
 1. Install the visualization marker for the localization particles:
+   
    `sudo apt install ros-humble-nav2-rviz-plugins`
 
 1. Run our simulation environment:
+   
    `ros2 launch limo_navigation limo_navigation.launch.py`. 
 
 1. After that, run the navigation capabilities for our LIMO robot:
+   
    `ros2 launch limo_navigation limo_navigation.launch.py` 
 
 1. In `rviz` add the following visualisation: `ParticeCloud`. Don't forget to change the `Topic` to `\particle_cloud`, the `Min Arrow Length` to `0.1`so to be able to see the particles.

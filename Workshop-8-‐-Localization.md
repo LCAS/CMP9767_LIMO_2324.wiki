@@ -21,3 +21,15 @@ The quality of AMCL estimation heavily depends on the initial pose estimate - tr
 
 Try out other critical parameters of the amcl node (number of particles (min, max), resample interval) and observe the difference in the results. 
 
+# Task 2 - Assessment arena
+
+1. Launch the simulation environment which is going to be used for the final assessment. You can use the instruction at the following [link](https://github.com/LCAS/CMP9767_LIMO/wiki/Assignment-Setup)
+
+1. Modify the `limo_localization.launch.py` file so to load the correct map for localizing the robot in this environment. In particular:
+   1. Modify line `48` from pointing at the file `map.yaml` to `assessment_map.yaml`
+
+1. In a new terminal, launch the navigation stack
+
+   `ros2 launch limo_navigation limo_navigation.launch.py`. 
+
+1. Now, similarly to last week's workshop's [Task 3](https://github.com/LCAS/CMP9767_LIMO/wiki/Workshop-7-%E2%80%90-Navigation#task-3---obstacle-avoidance), use `rqt` to modify the `inflation_radius` of the `global_` and `local_` costmap so to find a working solution that allows your robot to have enough free space where to plan its path. 

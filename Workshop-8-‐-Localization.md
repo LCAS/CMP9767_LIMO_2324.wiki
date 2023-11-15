@@ -6,7 +6,7 @@
 
 1. Run our simulation environment:
    
-   `ros2 launch limo_navigation limo_navigation.launch.py`. 
+   `ros2 launch limo_gazebosim limo_gazebo_diff.launch.py`. 
 
 1. After that, run the navigation capabilities for our LIMO robot:
    

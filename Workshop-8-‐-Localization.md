@@ -12,7 +12,10 @@
    
    `ros2 launch limo_navigation limo_navigation.launch.py` 
 
-1. In `rviz` add the following visualisation: `ParticeCloud`. Don't forget to change the `Topic` to `\particle_cloud`, the `Min Arrow Length` to `0.1`so to be able to see the particles.
+1. In `rviz` add the following visualisation: `ParticeCloud`. Don't forget to change:
+   * the `Topic` to `\particle_cloud`, 
+   * the `Min Arrow Length` to `0.1`so to be able to see the particles
+   * Expanding Topic, change the `History Policy` to `Keep all` and `Reliability Policy` to `Best Effort`
 
 1. Now, teleoperate the robot (e.g. by using 2D Nav Goal in rviz as described in [Workshop 7](https://github.com/LCAS/CMP9767_LIMO/wiki/Workshop-6-%E2%80%90-Navigation#task-1---start-moving-the-robot-autonomously) or by using keyboard `ros2 run teleop_twist_keyboard teleop_twist_keyboard`) and note the behaviour of the amcl particles together with localisation quality. If your robot gets lost, you can call `ros2 service call /reinitialize_global_localization std_srvs/srv/Empty` to re-initialise all particles uniformly over the map. 
 

@@ -8,9 +8,10 @@ Viewing and saving images: [`image_view`](https://wiki.ros.org/image_view)
 ```
 ros2 run image_view image_view --ros-args -r image:=/limo/depth_camera_link/image_raw
 ```
- - rqt, rviz
+Also from RQt: `sudo apt-get install ros-humble-rqt-image-view` and then `ros2 run rqt_image_view rqt_image_view --ros-args -r image:=/limo/depth_camera_link/image_raw` or select image topic from the list.
 
- - recording and playback from to rosbags 
+ - recording and playback from to rosbags
+`ros2 bag record <topics>` and then `ros2 bag play <filename>`. Check QoS and rosbags with the real robot. 
 
  ### Colour detection
  - publish centre of the largest object

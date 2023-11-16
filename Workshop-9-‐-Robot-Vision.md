@@ -13,6 +13,8 @@ Also from RQt: `sudo apt-get install ros-humble-rqt-image-view` and then `ros2 r
  - recording and playback from to rosbags
 `ros2 bag record <topics>` and then `ros2 bag play <filename>`. Check QoS and rosbags with the real robot. 
 
+Check tools for streaming from the camera.
+
  ### Colour detection
  - publish centre of the largest object
  - RGB vs HSV

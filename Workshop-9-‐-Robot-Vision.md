@@ -4,7 +4,12 @@
 
 ## Tasks
  ### Tools
- - image_view, rqt, rviz
+Viewing and saving images: [`image_view`](https://wiki.ros.org/image_view)
+```
+ros2 run image_view image_view --ros-args -r image:=/limo/depth_camera_link/image_raw
+```
+ - rqt, rviz
+
  - recording and playback from to rosbags 
 
  ### Colour detection

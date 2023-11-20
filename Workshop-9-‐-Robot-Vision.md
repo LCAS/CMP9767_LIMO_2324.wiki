@@ -28,6 +28,14 @@ Check tools for streaming from the camera.
 ```
 ros2 run find_object_2d find_object_2d --ros-args -r image:=/limo/depth_camera_link/image_raw -p objects_path:=[path_to_your_objects] -p gui:=false
 ```
+
+```
+darknet_ros:
+  ros__parameters:
+    subscribers:
+      camera_reading:
+        topic: /limo/depth_camera_link/image_raw
+```
  ### Vision-based control
  - bang-bang controller to keep the object in the centre of the screen
  - hysteresis and P controller

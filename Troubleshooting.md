@@ -7,7 +7,7 @@ Here is a list of possible issues or unpleasant situations and how to solve them
    > In the same terminal, ``export DISPLAY:=1`` and then re-run the command generating the error again. It should be fixed now.
 
 1. When opening ``rqt_tf_tree`` there are two trees and the camera sensor has its own tree not connected to the ``base_link``. Is this normal?
-   > Generally speaking, this is not correct and it should not be the case. It's a know issue with the platform and we will try to solve asap (because ``agilex`` is not patching it).
+   > Generally speaking, this is not correct and it should not be the case. This has been addressed through the recent updates to the repository.
 
 1. I've cloned the repo and pull the latest changes, however I incurred this compilation error regarding the astra_camera: 
    > 

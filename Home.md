@@ -11,6 +11,7 @@
  * Week 6 - Enhancement Week
  * [Workshop 7 - Navigation](https://github.com/LCAS/CMP9767_LIMO/wiki/Workshop-6-%E2%80%90-Navigation)
  * [Workshop 8 - Localization](https://github.com/LCAS/CMP9767_LIMO/wiki/Workshop-8-%E2%80%90-Localization)
+ * [Workshop 9 ‐ Robot Vision](https://github.com/LCAS/CMP9767_LIMO/wiki/Workshop-9-%E2%80%90-Robot-Vision)
 
 ## Troubleshooting
  * [FAQ](https://github.com/LCAS/CMP9767_LIMO/wiki/Troubleshooting)

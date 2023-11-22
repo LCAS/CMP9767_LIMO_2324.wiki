@@ -12,7 +12,7 @@
 
  ## Task 2: Colour detection
 * Run the simulator and insert a coloured object (e.g. a construction cone) from the object library in front of the robot. You might need to adjust the size of the cone so that it fits entirely into the image.
-* Create a catkin package `my_opencv_test`, which should depend on `cv_bridge` and `rclpy` (see the [tutorial](https://docs.ros.org/en/humble/Tutorials/Beginner-Client-Libraries/Creating-Your-First-ROS2-Package.html))
+* Create a ROS package `opencv_test`, which should depend on `cv_bridge` and `rclpy` (see the [practical example](https://github.com/LCAS/CMP9767_LIMO/wiki/Practical-Examples#create-a-new-package-and-node-for-opencv-applications) how to build the package with a node from scratch.)
 * Be inspired by the following example [`opencv_test.py`](https://github.com/LCAS/CMP9767_LIMO/blob/main/uol_cmp9767_tutorial/uol_cmp9767_tutorial/opencv_test.py) and develop a Python node which subscribes to the camera of your LIMO robot, and e.g. masks out a specific colour in the image (e.g. orange for the construction cone). For masking out, the OpenCV function [`inRange`](https://docs.opencv.org/3.4/da/d97/tutorial_threshold_inRange.html) can be quite handy as also used in [this code](https://github.com/LCAS/teaching/blob/42132582719f52c6e941b2d7eb372715a530f856/cmp3103m-code-fragments/scripts/color_contours.py#L33-L35).
 * Calculate the size and location of the segmented object (e.g. by either finding min/max pixel coordinates in the segmented image or by using [connectedComponentsWithStats](https://docs.opencv.org/4.x/d3/dc0/group__imgproc__shape.html#ga107a78bf7cd25dec05fb4dfc5c9e765f)).
 * Print out the size and centre location of the largest object in the terminal window.

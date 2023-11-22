@@ -1,4 +1,4 @@
-# Create a new package and node for OpenCV applications
+# Create a package with a node for OpenCV applications
 
 * Create a new workspace (or use the existing one): 
 ```

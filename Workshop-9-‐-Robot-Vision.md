@@ -20,7 +20,7 @@
 
  ## Task 3: Object detection
 * Use the simulation scenario with the construction cone as above.
-* Install the [find_object_2d](https://github.com/ros2-gbp/find_object_2d-release) package: `sudo apt-get install ros-humble-find-object-2d`. Then run the application as `ros2 run find_object_2d find_object_2d image:=<image_topic>` and subscribe to the colour image topic. Train a cone detector and save the model (i.e. a simple image) into a directory. Inspect the `objects` topic (see [find_object_2d](http://wiki.ros.org/find_object_2d)) and see if you can find the size and location of the object.
+* Install the [find_object_2d](https://github.com/ros2-gbp/find_object_2d-release) package: `sudo apt-get install ros-humble-find-object-2d`. Then run the application as `ros2 run find_object_2d find_object_2d image:=<image_topic>` and subscribe to the colour image topic. "Train" a cone detector (simply mark a rectangular area of the image to indicate the object's binding box) and save the model (i.e. a simple image) into a directory. Inspect the `objects` topic (see [find_object_2d](http://wiki.ros.org/find_object_2d)) and see if you can find the size and location of the object.
 * Compare the detection robustness against the colour detector from the previous task.
 * Try running the node in a non-interactive mode with your saved model: `ros2 run find_object_2d find_object_2d --ros-args -r image:=/limo/depth_camera_link/image_raw -p objects_path:=[path_to_your_objects] -p gui:=false`.
 * Try it out on LIMO with a real object!

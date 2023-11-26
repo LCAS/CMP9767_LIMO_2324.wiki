@@ -36,3 +36,27 @@ colcon build --symlink-install
 . install/setup.bash 
 ros2 run opencv_test opencv_test 
 ```
+
+# Working with a new GitHub repository
+* Create a new, empty repository on GitHub webpage. Add README, LICENCE and .gitignore files.
+* On the LIMO docker, create your own ros2 workspace
+```
+cd /workspaces/
+sudo mkdir my_ros2_ws
+sudo chown ros:ros my_ros2_ws
+cd my_ros2_ws
+mkdir src
+cd src
+git clone link_to_your_repository.git
+```
+* Make an example change in your local repository. First, re-open the local repository in VSCode, add some text to the README file and then click on the Source Control tab in VSC (Ctrl+Shift+G). Stage all changes and then make a new commit. If this is your first time with git, you will also need to setup your user name details. In the terminal type:
+```
+git config --global user.name "your_name"
+git config --global user.email "your_email"
+```
+* After the local commit, sync changes with the remote repository. If you check your repository through GitHub pages, you should see it there.
+* You can now add packages and files to the repository after each session and keep that code up to date. 
+* If you return back to coding in this local repository, first pull any changes from the remote repository by issuing `git pull` or sync button in VSC.
+
+
+

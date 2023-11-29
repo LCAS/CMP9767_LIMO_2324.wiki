@@ -6,7 +6,7 @@ Please ensure that all software updates on your Ubuntu OS are completed before c
 This is probably the easiest option since our docker container includes Ubuntu OS, ROS2 and LIMO robot drivers all pre-installed so after initial deployment the simulator can be used straight away. This setup works best on Linux OS (direct deployment of docker on Windows and MacOS not tested thoroughly) but its performance might be far from optimal on slower PCs. The [detailed instructions](https://github.com/LCAS/teaching/wiki/Using-the-Docker-Image) feature a "plain" CPU image that should run anywhere (also on Windows, Mac etc.) [develop/kasm-lcas-jammy.docker-compose.yaml](https://raw.githubusercontent.com/LCAS/kasm-workspaces-core-images/develop/kasm-lcas-jammy.docker-compose.yaml). For improved performance and GPU support, a separate image is provided (requires NVIDIA docker runtime on host) and can be deployed using the following _docker-compose_ file instead: [nvidia_develop/kasm-lcas-jammy.docker-compose.yaml](https://raw.githubusercontent.com/LCAS/kasm-workspaces-core-images/nvidia_develop/kasm-lcas-jammy.docker-compose.yaml).
 
 # Native
-If a docker installation does not work well for you, or you'd like a better performance, you can install the robot simulation software directly on your PC running Ubuntu OS (also on VM). 
+If a docker installation does not work well for you, or you'd like better performance, you can install the robot simulation software directly on your PC running Ubuntu OS, which works also on VM and when using WSL on Windows (see instructions below).
 
  * Install ROS2 Humble following this [tutorial](https://docs.ros.org/en/humble/Installation/Ubuntu-Install-Debians.html). Choose the Desktop Install option (`ros-humble-desktop`).
 
@@ -52,3 +52,14 @@ git clone https://github.com/libuvc/libuvc.git &&\
     source install/setup.bash
     ros2 launch limo_gazebosim limo_gazebo_diff.launch.py
     ```
+## Ubuntu on Windows using WSL2
+Author: Jacob Swindell
+
+Windows Subsystem for Linux (WSL) can also be used to run the simulator. If you are running an up-to-date Windows 10 or 11 install then you can [install WSL](https://cloudbytes.dev/snippets/how-to-install-wsl2-on-windows-1011) with:
+```
+wsl --install Ubuntu-22.04
+```
+
+For the smoothest experience with WSL, it is recommended to use Windows 11. This is because of the ability to display graphics [works out of the box on Windows 11](https://learn.microsoft.com/en-us/windows/wsl/tutorials/gui-apps). Windows 10 requires an [X server](https://sourceforge.net/projects/vcxsrv/) to be set up, running and connected to the WSL instance to display the simulator.
+
+Once WSL has been installed then simply follow the instructions above for setting up the simulation natively, using the new WSL Ubuntu instance. If you run into issues with apt being very slow or not installing packages properly then you may have to [change your DNS in WSL](https://askubuntu.com/questions/1364984/dns-not-working-on-wsl).

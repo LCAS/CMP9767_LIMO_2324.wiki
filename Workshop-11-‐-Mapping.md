@@ -1,5 +1,13 @@
 # Work in progress!
 
+# Task 1 - Mapping
+* Run the simulator with the default environment.
+* Run the slam toolbox: `ros2 launch slam_toolbox online_async_launch.py use_sim_time:=true`
+* Run RViz (`rviz2`) and add map visualisation (Add, By topic, /map/Map). Change the fixed frame from _base_link_ to _map_.
+* Drive the robot around and cover the entire environment to complete the map.
+* Save the map using _map_saver_: `ros2 run nav2_map_server map_saver_cli -f my_map`.
+* Inspect the created files including _my_map.yaml_ and _.pgm_. Copy them to the maps folder in your development package (e.g. `uol_cmp9767_tutorial/maps/`).
+ 
 # Preparations
 
 * You should start working on your assignment this week but the workshop tasks below should help you in developing additional functionality for your individual projects.

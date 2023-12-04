@@ -9,7 +9,7 @@
  * [Workshop 4 - Vision Sensors](https://github.com/LCAS/CMP9767_LIMO/wiki/Workshop-4-%E2%80%90-Vision-Sensors)
  * [Workshop 5 - Simulation and workspaces](https://github.com/LCAS/CMP9767_LIMO/wiki/Workshop-5-%E2%80%90-Simulation-and-workspaces)
  * Week 6 - Enhancement Week
- * [Workshop 7 - Navigation](https://github.com/LCAS/CMP9767_LIMO/wiki/Workshop-6-%E2%80%90-Navigation)
+ * [Workshop 7 - Navigation](https://github.com/LCAS/CMP9767_LIMO/wiki/Workshop-7-%E2%80%90-Navigation)
  * [Workshop 8 - Localization](https://github.com/LCAS/CMP9767_LIMO/wiki/Workshop-8-%E2%80%90-Localization)
  * [Workshop 9 ‐ Robot Vision](https://github.com/LCAS/CMP9767_LIMO/wiki/Workshop-9-%E2%80%90-Robot-Vision)
  * [Workshop 10 ‐ Image Geometry](https://github.com/LCAS/CMP9767_LIMO/wiki/Workshop-10-%E2%80%90-Image-Geometry)

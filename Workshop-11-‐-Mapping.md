@@ -6,7 +6,7 @@
 * Run RViz (`rviz2`) and add map visualisation (Add, By topic, /map/Map). Change the fixed frame from _base_link_ to _map_.
 * Use the teloperation node to drive the robot around and cover the entire environment to complete the map: `ros2 run teleop_twist_keyboard teleop_twist_keyboard`.
 * Save the created map using _map_saver_: `ros2 run nav2_map_server map_saver_cli -f my_map`.
-* Inspect the created files including _my_map.yaml_ and _.pgm_. It is a good practice to store these files in the `maps` folder of your development package (e.g. `uol_cmp9767_tutorial/maps/`).
+* Inspect the created files including _my_map.yaml_ and _.pgm_. It is a good practice to store these files in the `maps` folder of your development package (e.g. in `uol_cmp9767_tutorial/maps/`).
  
 # Preparations
 

@@ -11,7 +11,7 @@
 * Inspect the created files including _my_map.yaml_ and _.pgm_. It is a good practice to store these files in the `maps` folder of your development package (e.g. in `uol_cmp9767_tutorial/maps/`). 
 * You can now terminate slam_toolbox. To use the newly created map, launch the navigation stack with an additional parameter specifying the map file: `ros2 launch limo_navigation limo_navigation.launch.py map:=my_map.yaml use_sim_time:=true`. It is a good practice to provide the full path to your map file (e.g. `map:=/home/kasm-user/ros2_ws/src/CMP9767_LIMO/uol_cmp9767_tutorial/maps/my_map.yaml`). Note the performance of the robot localisation component whilst navigating around.
 
-# Task 2 - Making changes
+# Task 2 - Making Changes
 Changes in the Environment
 * Modify the simulation environment by adding 2-4 new static obstacles, remap the environment again and save the resulting map. Note the changes in localisation/navigation quality when using the two maps built before and after the modifications. 
 

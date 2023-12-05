@@ -11,8 +11,17 @@
 * Inspect the created files including _my_map.yaml_ and _.pgm_. It is a good practice to store these files in the `maps` folder of your development package (e.g. in `uol_cmp9767_tutorial/maps/`). 
 * You can now terminate slam_toolbox. To use the newly created map, launch the navigation stack with an additional parameter specifying the map file: `ros2 launch limo_navigation limo_navigation.launch.py map:=my_map.yaml use_sim_time:=true`. It is a good practice to provide the full path to your map file (e.g. `map:=/home/kasm-user/ros2_ws/src/CMP9767_LIMO/uol_cmp9767_tutorial/maps/my_map.yaml`). Note the performance of the robot localisation component whilst navigating around.
 
-# Task 2 - Mapping Changes in the Environment
+# Task 2 - Making changes
+Changes in the Environment
 * Modify the simulation environment by adding 2-4 new static obstacles, remap the environment again and save the resulting map. Note the changes in localisation/navigation quality when using the two maps built before and after the modifications. 
+
+Changing slam_toolbox parameters
+* Read about the slam_toolbox [key parameters](https://github.com/SteveMacenski/slam_toolbox#toolbox-params).
+* Establish input arguments for the online_async_launch node: `ros2 launch slam_toolbox online_async_launch.py --show-args`. Note the `slam_params_file` argument and the default location of the config file.
+* Make a local copy of the default config file: `cp /opt/ros/humble/share/slam_toolbox/config/mapper_params_online_async.yaml .`
+* Make changes to some key parameters in that file: e.g. increase the map resolution to 0.01. 
+* Launch the toolbox with the modified config file: `ros2 launch slam_toolbox online_async_launch.py slam_params_file:=mapper_params_online_async.yaml` and note the changes to the resulting map. Experiment with other parameters and note the behaviour of the mapping toolbox.
+* If you would like to keep that file, store it in the config folder of your package.
 
 # Task 3 - The Real Stuff!
 * Run the slam_toolbox on the robot, map the lab and use the map with the navigation stack to direct the robot to selected points in the environment. Identify the difficult spots - what might be the reasons for lower performance in such places?

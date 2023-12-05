@@ -12,7 +12,7 @@
 * You can now terminate slam_toolbox. To use the newly created map, launch the navigation stack with an additional parameter specifying the map file: `ros2 launch limo_navigation limo_navigation.launch.py map:=my_map.yaml`. Note the performance of the robot localisation component.
 
 # Task 2 - Mapping Changes in the Environment
-* Modify the simulation environment by adding new static obstacles and remap the environment again. Note the changes in localisation/navigation quality with the two maps built before and after the modifications. 
+* Modify the simulation environment by adding 2-4 new static obstacles, remap the environment again and save the resulting map. Note the changes in localisation/navigation quality when using the two maps built before and after the modifications. 
 
 # Task 3 - The Real Stuff!
 * Run the slam_toolbox on the robot, map the lab and use the map with the navigation stack to direct the robot to selected points in the environment. Identify the difficult spots - what might be the reasons for lower performance in such places?

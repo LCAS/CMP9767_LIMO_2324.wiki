@@ -8,5 +8,5 @@ These new simulation environments can be used with our simulation setup as follo
 ```
 ros2 launch limo_gazebosim limo_gazebo_diff.launch.py world:=src/limo_gazebosim/worlds/potholes_simple.world
 ```
-If you run the simulation from the docker image you will need to provide the full path to the world which is located at `/opt/ros/lcas_addons/src/limo_ros2/src/limo_gazebosim/worlds/potholes_simple.world`.
+The realistic map is called `potholes.world`. If you run the simulation from the docker image you will need to provide the full path to the world which is located at `/opt/ros/lcas_addons/src/limo_ros2/src/limo_gazebosim/worlds/potholes_simple.world`.
 

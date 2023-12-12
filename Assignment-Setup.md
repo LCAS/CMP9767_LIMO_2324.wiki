@@ -35,4 +35,3 @@ ros2 launch limo_navigation limo_navigation.launch.py use_sim_time:=true map:=sr
  ```
  ros2 run assignment_template example_nav_to_pose
  ```
- 

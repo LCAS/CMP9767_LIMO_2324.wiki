@@ -24,9 +24,10 @@ When you build and source the package you can do the following:
  ros2 launch limo_gazebosim limo_gazebo_diff.launch.py world:=src/cmp9767_limo/assignment_template/worlds/potholes.world
  ``` 
  2. Run the navigation node with hi-resolution maps and adjusted navigation parameters:
- ```ros2 launch limo_navigation limo_navigation.launch.py use_sim_time:=true map:=src/cmp9767_limo/assignment_template/maps/potholes_20mm.yaml params_file:=src/cmp9767_limo/assignment_template/params/nav2_params.yaml
  ```
- 3. Run the object detector:
+ros2 launch limo_navigation limo_navigation.launch.py use_sim_time:=true map:=src/cmp9767_limo/assignment_template/maps/potholes_20mm.yaml params_file:=src/cmp9767_limo/assignment_template/params/nav2_params.yaml
+ ```
+ 3. Run the object detector node:
  ```
  ros2 run assignment_template object_detector
  ```
@@ -34,8 +35,4 @@ When you build and source the package you can do the following:
  ```
  ros2 run assignment_template example_nav_to_pose
  ```
-
- ```
- ``` 
-
  

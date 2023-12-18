@@ -10,6 +10,12 @@ ros2 launch limo_gazebosim limo_gazebo_diff.launch.py world:=src/limo_gazebosim/
 ```
 The realistic map is called `potholes.world`. If you run the simulation from the docker image you will need to provide the full path to the world which is located at `/opt/ros/lcas_addons/src/limo_ros2/src/limo_gazebosim/worlds/potholes_simple.world`.
 
+The actual setup including the arena, pothole printouts and the robot looks as follows:
+
+<img src="https://github.com/LCAS/CMP9767_LIMO/blob/main/wiki/images/potholes/potholes_simple_screenshot.png" width="300"/>
+
+All the components are available from the cupboards in INB1101. If you would like to use those for testing, please arrange a session with our technicians.
+
 # ROS Package Template
 This repository now contains a helper ROS package called [assignment_template](https://github.com/LCAS/CMP9767_LIMO/tree/main/assignment_template) which can act as a reference point for your developments. You can set it up in your own repository and develop the assignment solution there (see the [GitHub guide](https://github.com/LCAS/CMP9767_LIMO/wiki/Practical-Examples#working-with-github-repositories) for further guidance on how to work with repositories).
 The package contains the following items:

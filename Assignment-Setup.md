@@ -12,9 +12,9 @@ The realistic map is called `potholes.world`. If you run the simulation from the
 
 The actual setup including the arena, pothole printouts and the robot looks as follows:
 
-<img src="https://github.com/LCAS/CMP9767_LIMO/blob/main/wiki/images/potholes/potholes_simple_screenshot.png" width="300"/>
+<img src="https://github.com/LCAS/CMP9767_LIMO/blob/main/wiki/images/potholes/pothole_arena.jpg" width="300"/>
 
-All the components are available from the cupboards in INB1101. If you would like to use those for testing, please arrange a session with our technicians.
+All the components are available from the cupboards in INB1101. Note that the location of potholes is not going to correspond to the layout from the simulation. If you would like to use this setup for testing, please arrange a session with our technicians.
 
 # ROS Package Template
 This repository now contains a helper ROS package called [assignment_template](https://github.com/LCAS/CMP9767_LIMO/tree/main/assignment_template) which can act as a reference point for your developments. You can set it up in your own repository and develop the assignment solution there (see the [GitHub guide](https://github.com/LCAS/CMP9767_LIMO/wiki/Practical-Examples#working-with-github-repositories) for further guidance on how to work with repositories).

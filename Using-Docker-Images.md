@@ -33,8 +33,3 @@ __Note:__ If you have installed docker with sudo on linux, you may receive the f
 1. __If you are on a shared computer (e.g. the lab PCs)__, make sure you log out of everything and you removed any password files etc.
 1. make sure to stop the container with the command `docker compose -f kasm-lcas-jammy.docker-compose.yaml down` 
 1. __If you are on a shared computer (e.g. the lab PCs)__ and you want to really make sure all your personal information is removed, simply run `docker volume rm kasm_lcas_jammy_home_root` to wipe all user files. Then, next time the container is restarted, it starts we a blank user directory (So, make sure you know how to quickly recreate your working environment. Again, best practice is to use something like git with https://github.com or https://gitlab.com
-
-
-## This is what it looks like
-
-[![desktop-video](docker-desktop.gif)](https://youtu.be/OcItGlbzu9w)
